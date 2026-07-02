@@ -20,7 +20,7 @@ export function Leadership() {
         <StaggerContainer className="grid gap-6 sm:grid-cols-3">
           {leadership.map((role) => (
             <motion.div key={role.role} variants={staggerItem}>
-              <Card className="group h-full transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft-lg">
+              <Card glass className="group h-full transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft-lg">
                 <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-soft text-lavender-600 transition-transform duration-300 group-hover:scale-110 dark:bg-charcoal-lighter dark:text-lavender-300">
                   <Users2 className="h-5 w-5" />
                 </div>

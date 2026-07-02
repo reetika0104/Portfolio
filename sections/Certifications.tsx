@@ -24,7 +24,7 @@ export function Certifications() {
             const Icon = getIcon(cert.icon);
             return (
               <motion.div key={cert.title} variants={staggerItem}>
-                <Card className="group flex h-full flex-col transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft-lg">
+                <Card glass className="group flex h-full flex-col transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft-lg">
                   <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-soft text-lavender-600 transition-transform duration-300 group-hover:scale-110 dark:bg-charcoal-lighter dark:text-lavender-300">
                     <Icon className="h-6 w-6" />
                   </div>

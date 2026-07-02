@@ -21,7 +21,7 @@ export function About() {
         <div className="grid gap-8 lg:grid-cols-[1.3fr_1fr]">
           {/* Summary */}
           <Reveal direction="right">
-            <Card className="h-full">
+            <Card glass className="h-full">
               <div className="space-y-4">
                 {about.summary.map((p, i) => (
                   <p
@@ -72,7 +72,7 @@ export function About() {
             </Reveal>
 
             <Reveal direction="left" delay={0.1}>
-              <Card>
+              <Card glass>
                 <div className="flex items-center gap-3">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-lavender-50 text-lavender-600 dark:bg-charcoal-lighter dark:text-lavender-300">
                     <GraduationCap className="h-5 w-5" />
@@ -109,7 +109,7 @@ export function About() {
         <StaggerContainer className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
           {stats.map((s) => (
             <motion.div key={s.label} variants={staggerItem}>
-              <Card className="text-center transition-transform duration-300 hover:-translate-y-1 hover:shadow-soft-lg">
+              <Card glass className="text-center transition-transform duration-300 hover:-translate-y-1 hover:shadow-soft-lg">
                 <p className="font-heading text-3xl font-bold gradient-text">
                   {s.value}
                 </p>

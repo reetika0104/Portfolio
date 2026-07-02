@@ -43,7 +43,7 @@ export function Experience() {
                     <Briefcase className="h-4 w-4" />
                   </span>
 
-                  <Card className="ml-8 sm:ml-0">
+                  <Card glass className="ml-8 sm:ml-0">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h3 className="font-heading font-semibold text-ink-800 dark:text-white">
                         {exp.role}

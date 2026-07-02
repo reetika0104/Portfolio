@@ -60,7 +60,7 @@ export function Contact() {
               {contactItems.map((item) => {
                 const Icon = item.icon;
                 const inner = (
-                  <Card className="group h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-soft-lg">
+                  <Card glass className="group h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-soft-lg">
                     <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-soft text-lavender-600 transition-transform duration-300 group-hover:scale-110 dark:bg-charcoal-lighter dark:text-lavender-300">
                       <Icon className="h-5 w-5" />
                     </div>

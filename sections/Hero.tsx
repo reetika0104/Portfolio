@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowDown, Download, Github, Linkedin, Mail, BadgeCheck } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { profile } from "@/lib/data";
 
@@ -102,7 +102,7 @@ export function Hero() {
           <motion.div
             animate={reduce ? undefined : { y: [0, -14, 0] }}
             transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="relative overflow-hidden rounded-[2rem] border border-white/60 bg-white/40 p-2 shadow-soft-lg backdrop-blur-sm dark:border-white/10 dark:bg-charcoal-light/40"
+            className="group relative rotate-2 overflow-hidden rounded-[2rem] border border-white/60 bg-white/40 p-2 shadow-soft-lg backdrop-blur-sm transition-transform duration-500 hover:rotate-0 dark:border-white/10 dark:bg-charcoal-light/40"
           >
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[1.5rem] bg-gradient-soft">
               <Image
@@ -116,25 +116,34 @@ export function Hero() {
             </div>
           </motion.div>
 
-          {/* Floating accent cards */}
+          {/* Floating status badge */}
           <motion.div
             animate={reduce ? undefined : { y: [0, 12, 0] }}
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -left-6 top-10 rounded-2xl border border-white/60 bg-white/80 px-4 py-3 shadow-soft backdrop-blur-md dark:border-white/10 dark:bg-charcoal-light/80"
+            className="absolute -left-6 top-10 flex items-center gap-3 rounded-2xl border border-white/60 bg-white/80 px-4 py-3 shadow-soft backdrop-blur-md dark:border-white/10 dark:bg-charcoal-light/80"
           >
-            <p className="text-xs text-ink-500 dark:text-ink-400">CGPA</p>
-            <p className="font-heading text-lg font-bold gradient-text">
-              {profile.cgpa}
-            </p>
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-brand text-white">
+              <BadgeCheck className="h-5 w-5" />
+            </span>
+            <div>
+              <p className="text-xs font-semibold text-ink-800 dark:text-white">
+                Open to internships
+              </p>
+              <p className="text-[11px] text-ink-500 dark:text-ink-400">
+                Data &amp; BI roles
+              </p>
+            </div>
           </motion.div>
+
+          {/* Floating CGPA card */}
           <motion.div
             animate={reduce ? undefined : { y: [0, -12, 0] }}
             transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
             className="absolute -right-4 bottom-10 rounded-2xl border border-white/60 bg-white/80 px-4 py-3 shadow-soft backdrop-blur-md dark:border-white/10 dark:bg-charcoal-light/80"
           >
-            <p className="text-xs text-ink-500 dark:text-ink-400">Focus</p>
-            <p className="font-heading text-sm font-bold text-ink-800 dark:text-white">
-              Data &amp; BI
+            <p className="text-xs text-ink-500 dark:text-ink-400">CGPA</p>
+            <p className="font-heading text-lg font-bold gradient-text">
+              {profile.cgpa}
             </p>
           </motion.div>
         </motion.div>
