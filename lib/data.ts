@@ -347,5 +347,6 @@ export const navLinks = [
   { label: "Experience", href: "#experience" },
   { label: "Certifications", href: "#certifications" },
   { label: "Achievements", href: "#achievements" },
+  { label: "Guestbook", href: "#guestbook" },
   { label: "Contact", href: "#contact" },
 ];

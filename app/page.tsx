@@ -12,6 +12,7 @@ import { Experience } from "@/sections/Experience";
 import { Certifications } from "@/sections/Certifications";
 import { Leadership } from "@/sections/Leadership";
 import { Achievements } from "@/sections/Achievements";
+import { Guestbook } from "@/sections/Guestbook";
 import { Contact } from "@/sections/Contact";
 
 export default function Home() {
@@ -30,6 +31,7 @@ export default function Home() {
         <Certifications />
         <Leadership />
         <Achievements />
+        <Guestbook />
         <Contact />
       </main>
       <Footer />

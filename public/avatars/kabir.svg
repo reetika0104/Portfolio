@@ -1,0 +1,23 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Avatar Kabir">
+  <defs>
+    <linearGradient id="k-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6941C6"/>
+      <stop offset="100%" stop-color="#8B7CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#k-bg)"/>
+  <!-- face -->
+  <circle cx="60" cy="58" r="24" fill="#EBC49A"/>
+  <!-- short hair -->
+  <path d="M36 52 a24 24 0 0 1 48 0 q-24 -14 -48 0 Z" fill="#2E2A24"/>
+  <path d="M36 52 q-2 -6 4 -8 M84 52 q2 -6 -4 -8" stroke="#2E2A24" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="51" cy="57" r="2.6" fill="#3B3B45"/>
+  <circle cx="69" cy="57" r="2.6" fill="#3B3B45"/>
+  <!-- eyebrows -->
+  <path d="M47 51 h8 M65 51 h8" stroke="#2E2A24" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- smile -->
+  <path d="M52 67 q8 6 16 0" stroke="#9C6B4A" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- shoulders -->
+  <path d="M28 120 a32 32 0 0 1 64 0 Z" fill="#E9E5FD"/>
+</svg>

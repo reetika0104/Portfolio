@@ -1,5 +1,6 @@
 import { Github, Linkedin, Mail } from "lucide-react";
 import { navLinks, profile } from "@/lib/data";
+import { VisitCounter } from "@/components/ui/VisitCounter";
 
 function PinterestIcon({ className }: { className?: string }) {
   return (
@@ -97,8 +98,13 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-ink-100 pt-6 text-center text-sm text-ink-400 dark:border-charcoal-lighter">
-          &copy; {year} {profile.name}. Built with Next.js &amp; Tailwind CSS.
+        <div className="mt-10 border-t border-ink-100 pt-6 dark:border-charcoal-lighter">
+          <div className="flex flex-col items-center justify-between gap-3 text-center text-sm text-ink-400 sm:flex-row sm:text-left">
+            <span>
+              &copy; {year} {profile.name}. Built with Next.js &amp; Tailwind CSS.
+            </span>
+            <VisitCounter />
+          </div>
         </div>
       </div>
     </footer>
