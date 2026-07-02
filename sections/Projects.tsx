@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { motion } from "framer-motion";
+import Image from "next/image";
 import { ArrowRight, Github, Target, Lightbulb, Sparkles } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { Pill } from "@/components/ui/Pill";
@@ -37,7 +37,7 @@ export function Projects() {
             const reversed = i % 2 === 1;
             return (
               <Reveal key={project.id} direction={reversed ? "left" : "right"}>
-                <Card className="overflow-hidden p-0">
+                <Card className="group overflow-hidden p-0">
                   <div
                     className={cn(
                       "grid gap-0 lg:grid-cols-2",
@@ -47,18 +47,20 @@ export function Projects() {
                     {/* Illustration */}
                     <div
                       className={cn(
-                        "relative flex min-h-[220px] items-center justify-center bg-gradient-to-br p-10 lg:[direction:ltr]",
+                        "relative min-h-[240px] overflow-hidden bg-gradient-to-br lg:[direction:ltr]",
                         accentGradient[project.accent]
                       )}
                     >
-                      <div className="absolute inset-0 opacity-20 [background-image:radial-gradient(circle_at_20%_30%,white_1px,transparent_1px)] [background-size:24px_24px]" />
-                      <motion.div
-                        whileHover={{ scale: 1.08, rotate: 3 }}
-                        transition={{ type: "spring", stiffness: 300 }}
-                        className="relative flex h-24 w-24 items-center justify-center rounded-3xl bg-white/20 backdrop-blur-sm"
-                      >
-                        <Icon className="h-12 w-12 text-white" />
-                      </motion.div>
+                      <Image
+                        src={project.image}
+                        alt={`${project.title} preview`}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 50vw"
+                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                      <div className="absolute left-4 top-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-white/80 text-lavender-600 shadow-soft backdrop-blur-md dark:bg-charcoal-light/80 dark:text-lavender-300">
+                        <Icon className="h-6 w-6" />
+                      </div>
                     </div>
 
                     {/* Content */}
@@ -110,6 +112,15 @@ export function Projects() {
       >
         {selected && (
           <div>
+            <div className="relative -mx-6 -mt-6 mb-5 aspect-[2/1] overflow-hidden rounded-t-3xl sm:-mx-8">
+              <Image
+                src={selected.image}
+                alt={`${selected.title} preview`}
+                fill
+                sizes="(max-width: 640px) 100vw, 640px"
+                className="object-cover"
+              />
+            </div>
             <p className="text-xs font-semibold uppercase tracking-wider text-lavender-500">
               {selected.timeline}
             </p>

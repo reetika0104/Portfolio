@@ -2,9 +2,7 @@
 
 import * as React from "react";
 import { Github, Linkedin, Mail, MapPin, Phone, Send, CheckCircle2 } from "lucide-react";
-import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { profile } from "@/lib/data";
 
@@ -47,127 +45,143 @@ export function Contact() {
   return (
     <section id="contact" className="section-padding">
       <div className="container-narrow">
-        <SectionHeading
-          eyebrow="Contact"
-          title="Let's connect"
-          subtitle="Open to internships and opportunities in Data Analytics, Business Intelligence, and Software Engineering."
-        />
+        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-charcoal via-[#241f38] to-charcoal p-6 shadow-soft-lg sm:p-10 lg:p-14">
+          {/* Ambient glow blobs */}
+          <div className="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-lavender-500/20 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 -right-16 h-80 w-80 rounded-full bg-rose/20 blur-3xl" />
 
-        <div className="grid gap-8 lg:grid-cols-2">
-          {/* Contact details */}
-          <Reveal direction="right">
-            <div className="grid h-full gap-4 sm:grid-cols-2">
-              {contactItems.map((item) => {
-                const Icon = item.icon;
-                const inner = (
-                  <Card glass className="group h-full transition-all duration-300 hover:-translate-y-1 hover:shadow-soft-lg">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-soft text-lavender-600 transition-transform duration-300 group-hover:scale-110 dark:bg-charcoal-lighter dark:text-lavender-300">
-                      <Icon className="h-5 w-5" />
+          <div className="relative">
+            <span className="inline-block rounded-full bg-white/10 px-4 py-1 text-xs font-semibold uppercase tracking-wider text-lavender-200">
+              Contact
+            </span>
+            <h2 className="mt-4 max-w-xl font-heading text-3xl font-bold leading-tight text-white sm:text-4xl">
+              Let&apos;s build{" "}
+              <span className="bg-gradient-to-r from-lavender-300 to-rose-light bg-clip-text text-transparent">
+                something great.
+              </span>
+            </h2>
+            <p className="mt-3 max-w-lg text-sm leading-relaxed text-ink-300">
+              Open to internships and opportunities in Data Analytics, Business
+              Intelligence, and Software Engineering. Let&apos;s connect.
+            </p>
+
+            <div className="mt-10 grid gap-8 lg:grid-cols-2">
+              {/* Contact details */}
+              <Reveal direction="right">
+                <div className="grid h-full gap-4 sm:grid-cols-2">
+                  {contactItems.map((item) => {
+                    const Icon = item.icon;
+                    const inner = (
+                      <div className="group h-full rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-white/20 hover:bg-white/10">
+                        <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-brand text-white transition-transform duration-300 group-hover:scale-110">
+                          <Icon className="h-5 w-5" />
+                        </div>
+                        <p className="mt-3 text-xs uppercase tracking-wider text-ink-400">
+                          {item.label}
+                        </p>
+                        <p className="mt-1 break-words text-sm font-medium text-white">
+                          {item.value}
+                        </p>
+                      </div>
+                    );
+                    return item.href ? (
+                      <a
+                        key={item.label}
+                        href={item.href}
+                        target={item.href.startsWith("http") ? "_blank" : undefined}
+                        rel="noopener noreferrer"
+                      >
+                        {inner}
+                      </a>
+                    ) : (
+                      <div key={item.label}>{inner}</div>
+                    );
+                  })}
+                </div>
+              </Reveal>
+
+              {/* Form */}
+              <Reveal direction="left">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-md sm:p-8">
+                  <form onSubmit={handleSubmit} className="space-y-4">
+                    <div>
+                      <label
+                        htmlFor="name"
+                        className="mb-1.5 block text-sm font-medium text-ink-200"
+                      >
+                        Name
+                      </label>
+                      <input
+                        id="name"
+                        name="user_name"
+                        type="text"
+                        required
+                        autoComplete="name"
+                        className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white outline-none transition-colors placeholder:text-ink-500 focus:border-lavender-400 focus:ring-2 focus:ring-lavender-500/30"
+                        placeholder="Your name"
+                      />
                     </div>
-                    <p className="mt-3 text-xs uppercase tracking-wider text-ink-400">
-                      {item.label}
+                    <div>
+                      <label
+                        htmlFor="email"
+                        className="mb-1.5 block text-sm font-medium text-ink-200"
+                      >
+                        Email
+                      </label>
+                      <input
+                        id="email"
+                        name="user_email"
+                        type="email"
+                        required
+                        autoComplete="email"
+                        className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white outline-none transition-colors placeholder:text-ink-500 focus:border-lavender-400 focus:ring-2 focus:ring-lavender-500/30"
+                        placeholder="you@example.com"
+                      />
+                    </div>
+                    <div>
+                      <label
+                        htmlFor="message"
+                        className="mb-1.5 block text-sm font-medium text-ink-200"
+                      >
+                        Message
+                      </label>
+                      <textarea
+                        id="message"
+                        name="message"
+                        required
+                        rows={4}
+                        className="w-full resize-none rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white outline-none transition-colors placeholder:text-ink-500 focus:border-lavender-400 focus:ring-2 focus:ring-lavender-500/30"
+                        placeholder="Tell me about the opportunity..."
+                      />
+                    </div>
+                    <Button
+                      type="submit"
+                      className="w-full"
+                      disabled={status !== "idle"}
+                    >
+                      {status === "sent" ? (
+                        <>
+                          <CheckCircle2 className="h-4 w-4" />
+                          Message Sent
+                        </>
+                      ) : status === "sending" ? (
+                        "Sending..."
+                      ) : (
+                        <>
+                          <Send className="h-4 w-4" />
+                          Send Message
+                        </>
+                      )}
+                    </Button>
+                    <p className="text-center text-xs text-ink-500">
+                      This form uses an EmailJS placeholder. Configure your keys
+                      to go live.
                     </p>
-                    <p className="mt-1 break-words text-sm font-medium text-ink-800 dark:text-white">
-                      {item.value}
-                    </p>
-                  </Card>
-                );
-                return item.href ? (
-                  <a
-                    key={item.label}
-                    href={item.href}
-                    target={item.href.startsWith("http") ? "_blank" : undefined}
-                    rel="noopener noreferrer"
-                  >
-                    {inner}
-                  </a>
-                ) : (
-                  <div key={item.label}>{inner}</div>
-                );
-              })}
+                  </form>
+                </div>
+              </Reveal>
             </div>
-          </Reveal>
-
-          {/* Form */}
-          <Reveal direction="left">
-            <Card gradientBorder>
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div>
-                  <label
-                    htmlFor="name"
-                    className="mb-1.5 block text-sm font-medium text-ink-700 dark:text-ink-200"
-                  >
-                    Name
-                  </label>
-                  <input
-                    id="name"
-                    name="user_name"
-                    type="text"
-                    required
-                    autoComplete="name"
-                    className="w-full rounded-xl border border-ink-200 bg-white px-4 py-2.5 text-sm text-ink-800 outline-none transition-colors focus:border-lavender-400 focus:ring-2 focus:ring-lavender-100 dark:border-charcoal-lighter dark:bg-charcoal dark:text-white"
-                    placeholder="Your name"
-                  />
-                </div>
-                <div>
-                  <label
-                    htmlFor="email"
-                    className="mb-1.5 block text-sm font-medium text-ink-700 dark:text-ink-200"
-                  >
-                    Email
-                  </label>
-                  <input
-                    id="email"
-                    name="user_email"
-                    type="email"
-                    required
-                    autoComplete="email"
-                    className="w-full rounded-xl border border-ink-200 bg-white px-4 py-2.5 text-sm text-ink-800 outline-none transition-colors focus:border-lavender-400 focus:ring-2 focus:ring-lavender-100 dark:border-charcoal-lighter dark:bg-charcoal dark:text-white"
-                    placeholder="you@example.com"
-                  />
-                </div>
-                <div>
-                  <label
-                    htmlFor="message"
-                    className="mb-1.5 block text-sm font-medium text-ink-700 dark:text-ink-200"
-                  >
-                    Message
-                  </label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    required
-                    rows={4}
-                    className="w-full resize-none rounded-xl border border-ink-200 bg-white px-4 py-2.5 text-sm text-ink-800 outline-none transition-colors focus:border-lavender-400 focus:ring-2 focus:ring-lavender-100 dark:border-charcoal-lighter dark:bg-charcoal dark:text-white"
-                    placeholder="Tell me about the opportunity..."
-                  />
-                </div>
-                <Button
-                  type="submit"
-                  className="w-full"
-                  disabled={status !== "idle"}
-                >
-                  {status === "sent" ? (
-                    <>
-                      <CheckCircle2 className="h-4 w-4" />
-                      Message Sent
-                    </>
-                  ) : status === "sending" ? (
-                    "Sending..."
-                  ) : (
-                    <>
-                      <Send className="h-4 w-4" />
-                      Send Message
-                    </>
-                  )}
-                </Button>
-                <p className="text-center text-xs text-ink-400">
-                  This form uses an EmailJS placeholder. Configure your keys to
-                  go live.
-                </p>
-              </form>
-            </Card>
-          </Reveal>
+          </div>
         </div>
       </div>
     </section>

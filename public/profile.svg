@@ -1,19 +1,28 @@
-<svg width="480" height="600" viewBox="0 0 480 600" xmlns="http://www.w3.org/2000/svg">
+<svg width="480" height="600" viewBox="0 0 480 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reetika Yadav monogram">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F3F1FE"/>
+      <stop offset="55%" stop-color="#F8EEFA"/>
       <stop offset="100%" stop-color="#FCEAF3"/>
     </linearGradient>
-    <linearGradient id="av" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#8B7CF6"/>
       <stop offset="100%" stop-color="#E879A7"/>
     </linearGradient>
+    <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B7CF6"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
   </defs>
   <rect width="480" height="600" fill="url(#bg)"/>
-  <circle cx="240" cy="230" r="110" fill="url(#av)" opacity="0.9"/>
-  <text x="50%" y="230" dy="0.35em" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="90" font-weight="700" fill="#ffffff">RY</text>
-  <rect x="120" y="380" width="240" height="24" rx="12" fill="#8B7CF6" opacity="0.35"/>
-  <rect x="150" y="424" width="180" height="18" rx="9" fill="#E879A7" opacity="0.35"/>
-  <text x="50%" y="520" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" fill="#6B7280">Add your professional photo</text>
-  <text x="50%" y="546" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" fill="#9CA3AF">Replace /public/profile.jpg</text>
+  <!-- soft blobs -->
+  <circle cx="90" cy="110" r="120" fill="#A78BFA" opacity="0.12"/>
+  <circle cx="410" cy="500" r="150" fill="#E879A7" opacity="0.12"/>
+  <!-- monogram ring -->
+  <circle cx="240" cy="270" r="132" fill="none" stroke="url(#ring)" stroke-width="6" opacity="0.55"/>
+  <circle cx="240" cy="270" r="108" fill="#ffffff" opacity="0.65"/>
+  <text x="50%" y="270" dy="0.35em" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="120" font-weight="700" fill="url(#mono)">RY</text>
+  <!-- name -->
+  <text x="50%" y="470" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" fill="#1F2937">Reetika Yadav</text>
+  <text x="50%" y="506" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" fill="#6B7280">Computer Engineering · Data &amp; BI</text>
 </svg>

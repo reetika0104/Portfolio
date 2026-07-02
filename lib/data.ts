@@ -130,6 +130,7 @@ export type Project = {
   github: string;
   accent: "lavender" | "rose" | "violet";
   icon: string;
+  image: string;
 };
 
 export const projects: Project[] = [
@@ -153,6 +154,7 @@ export const projects: Project[] = [
     github: "https://github.com/reetika0104",
     accent: "lavender",
     icon: "Boxes",
+    image: "/projects/blockchain-etl.svg",
   },
   {
     id: "credit-risk",
@@ -174,6 +176,7 @@ export const projects: Project[] = [
     github: "https://github.com/reetika0104",
     accent: "rose",
     icon: "ShieldCheck",
+    image: "/projects/credit-risk.svg",
   },
   {
     id: "churn-analytics",
@@ -195,6 +198,7 @@ export const projects: Project[] = [
     github: "https://github.com/reetika0104",
     accent: "violet",
     icon: "TrendingUp",
+    image: "/projects/churn-analytics.svg",
   },
 ];
 
