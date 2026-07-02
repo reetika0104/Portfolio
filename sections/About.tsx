@@ -6,7 +6,7 @@ import { Pill } from "@/components/ui/Pill";
 import { Reveal, StaggerContainer, staggerItem } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { motion } from "framer-motion";
-import { about, profile, stats } from "@/lib/data";
+import { about, education, profile, stats } from "@/lib/data";
 
 export function About() {
   return (
@@ -73,19 +73,33 @@ export function About() {
 
             <Reveal direction="left" delay={0.1}>
               <Card>
-                <div className="flex items-start gap-4">
+                <div className="flex items-center gap-3">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-lavender-50 text-lavender-600 dark:bg-charcoal-lighter dark:text-lavender-300">
                     <GraduationCap className="h-5 w-5" />
                   </div>
-                  <div>
-                    <h4 className="font-heading font-semibold text-ink-800 dark:text-white">
-                      B.Tech, Computer Engineering
-                    </h4>
-                    <p className="mt-1 text-sm text-ink-500 dark:text-ink-400">
-                      {profile.graduation} &middot; CGPA {profile.cgpa}
-                    </p>
-                  </div>
+                  <h4 className="font-heading font-semibold text-ink-800 dark:text-white">
+                    Education
+                  </h4>
                 </div>
+                <ul className="mt-4 space-y-4">
+                  {education.map((edu) => (
+                    <li
+                      key={edu.degree}
+                      className="border-l-2 border-lavender-200 pl-4 dark:border-charcoal-lighter"
+                    >
+                      <p className="text-sm font-semibold text-ink-800 dark:text-white">
+                        {edu.degree}
+                      </p>
+                      <p className="mt-0.5 text-sm text-ink-500 dark:text-ink-400">
+                        {edu.institution}
+                      </p>
+                      <p className="mt-0.5 text-xs text-ink-400">
+                        {edu.period}
+                        {edu.score ? ` · ${edu.score}` : ""}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
               </Card>
             </Reveal>
           </div>

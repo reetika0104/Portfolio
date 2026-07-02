@@ -5,27 +5,57 @@
 
 export const profile = {
   name: "Reetika Yadav",
+  fullName: "Reetika Akhilesh Yadav",
   firstName: "Reetika",
   role: "Computer Engineering Student",
   tagline: "Aspiring Data Analyst | Business Intelligence Enthusiast | Power BI Developer",
   intro:
-    "I turn raw data into clear, decision-ready stories. Currently studying Computer Engineering while building hands-on expertise in analytics, dashboards, and business intelligence.",
-  location: "India",
-  email: "reetika.yadav@example.com",
-  cgpa: "8.6 / 10",
-  graduation: "Expected 2026",
-  languages: ["English", "Hindi"],
+    "I turn raw data into clear, decision-ready stories. Currently pursuing Computer Engineering at Thakur College of Engineering & Technology while building hands-on expertise in analytics, dashboards, and business intelligence.",
+  location: "Mumbai, Maharashtra",
+  email: "reetikawork1@gmail.com",
+  phone: "+91 74003 35601",
+  college: "Thakur College of Engineering & Technology",
+  degree: "B.E. Computer Engineering",
+  cgpa: "9.4 / 10",
+  graduation: "Expected 2027",
+  languages: ["English", "Hindi", "Marathi"],
   resumeUrl: "/resume.pdf",
-  photo: "/profile.jpg",
+  // Replace with a real photo at /public/profile.jpg and update this path.
+  photo: "/profile.svg",
   socials: {
-    github: "https://github.com/reetikayadav",
-    linkedin: "https://linkedin.com/in/reetikayadav",
+    github: "https://github.com/reetika0104",
+    linkedin: "https://www.linkedin.com/in/reetika-yadav-a38979327",
+    pinterest: "https://www.pinterest.com/reetikay101/_created",
   },
 };
 
+export const education = [
+  {
+    degree: "B.E. Computer Engineering",
+    institution: "Thakur College of Engineering & Technology",
+    location: "Mumbai, India",
+    period: "2023 - 2027",
+    score: "CGPA 9.4 / 10",
+  },
+  {
+    degree: "Higher Secondary Certificate (H.S.C)",
+    institution: "Thakur College of Science & Commerce",
+    location: "Mumbai, India",
+    period: "2023",
+    score: "",
+  },
+  {
+    degree: "Secondary School Certificate (S.S.C)",
+    institution: "St. John's High School",
+    location: "Mumbai, India",
+    period: "2021",
+    score: "",
+  },
+];
+
 export const about = {
   summary: [
-    "I'm a Computer Engineering student with a strong focus on data analytics and business intelligence. I enjoy the full journey of data, from extracting and cleaning it with SQL and Python, to modeling and visualizing insights in Power BI.",
+    "I'm a Computer Engineering student at Thakur College of Engineering & Technology with a strong focus on data analytics and business intelligence. I enjoy the full journey of data, from extracting and cleaning it with SQL and Python, to modeling and visualizing insights in Power BI.",
     "My approach blends engineering rigor with a problem-solving mindset. I care about clean data, readable dashboards, and insights that people can actually act on. I'm continually learning, whether that's a new DAX pattern, a statistical method, or a better way to communicate results.",
   ],
   highlights: [
@@ -36,14 +66,16 @@ export const about = {
     "SQL",
     "Business Intelligence",
     "Data Visualization",
+    "EDA",
+    "KPI Reporting",
     "Problem Solving",
   ],
 };
 
 export const stats = [
+  { label: "CGPA", value: "9.4" },
   { label: "Projects Built", value: "3+" },
-  { label: "Certifications", value: "4" },
-  { label: "Training Hours", value: "570+" },
+  { label: "Certifications", value: "5+" },
   { label: "Hackathon Wins", value: "2" },
 ];
 
@@ -57,22 +89,27 @@ export const skillCategories: SkillCategory[] = [
   {
     title: "Programming",
     icon: "Code2",
-    skills: ["Python", "SQL", "MySQL", "PostgreSQL"],
+    skills: ["Python", "SQL"],
   },
   {
-    title: "Data Analytics",
+    title: "Data Analytics & BI",
     icon: "BarChart3",
-    skills: ["Power BI", "Excel", "Power Query", "DAX", "Pandas", "NumPy", "Matplotlib"],
+    skills: ["Power BI", "Tableau", "Excel", "Power Query", "DAX", "KPI Reporting", "EDA", "Statistical Analysis"],
   },
   {
-    title: "Database",
+    title: "Python Libraries",
+    icon: "LineChart",
+    skills: ["Pandas", "NumPy", "Matplotlib"],
+  },
+  {
+    title: "Databases",
     icon: "Database",
-    skills: ["SQL Server", "MySQL", "PostgreSQL"],
+    skills: ["MySQL", "PostgreSQL", "Microsoft SQL Server"],
   },
   {
-    title: "Tools",
+    title: "Tools & Platforms",
     icon: "Wrench",
-    skills: ["Git", "GitHub", "VS Code", "MS Office"],
+    skills: ["Git", "GitHub", "VS Code", "MS Office", "Linux"],
   },
   {
     title: "Soft Skills",
@@ -99,63 +136,63 @@ export const projects: Project[] = [
   {
     id: "blockchain-etl",
     title: "Blockchain Enabled ETL Based Inventory Analytics System",
-    timeline: "2024",
-    tech: ["Python", "SQL", "Power BI", "Blockchain", "ETL"],
+    timeline: "Mar 2026 - Present",
+    tech: ["Python", "SQL", "Pandas", "Power BI", "Blockchain", "ETL"],
     problem:
       "Traditional inventory systems suffer from data tampering, poor traceability, and fragmented reporting across warehouses, making analytics unreliable.",
     solution:
-      "Designed an ETL pipeline that ingests inventory events, anchors immutable records on a blockchain ledger, and surfaces verified data in a Power BI analytics layer.",
+      "Developing a blockchain-enabled inventory analytics system for transparent, tamper-proof tracking. Built ETL pipelines with Python, Pandas, and SQL to extract, clean, transform, and load inventory data for reporting.",
     features: [
-      "Automated ETL extraction and transformation of inventory records",
-      "Tamper-evident storage using a blockchain ledger",
-      "Real-time inventory KPIs and stock-movement dashboards",
-      "Audit trail for every inventory transaction",
+      "Automated ETL extraction, cleaning, and transformation of inventory records",
+      "Tamper-proof storage using a blockchain ledger",
+      "Power BI dashboards for stock levels, transaction trends, and low-stock alerts",
+      "Inventory movement and supply chain KPI monitoring",
     ],
     impact:
-      "Improved data trustworthiness and reduced reconciliation effort, giving stakeholders a single verified source of truth for inventory analytics.",
-    github: "https://github.com/reetikayadav/blockchain-etl-inventory",
+      "Delivers a single, verified source of truth for inventory analytics, improving data trustworthiness and reducing reconciliation effort.",
+    github: "https://github.com/reetika0104",
     accent: "lavender",
     icon: "Boxes",
   },
   {
     id: "credit-risk",
     title: "Credit Risk Assessment Dashboard",
-    timeline: "2024",
-    tech: ["Power BI", "SQL", "DAX", "Python"],
+    timeline: "Aug 2025 - Nov 2025",
+    tech: ["Python", "SQL", "Power BI", "Pandas", "Statistics"],
     problem:
-      "Lenders needed a fast, visual way to assess borrower risk and monitor portfolio health instead of digging through static spreadsheets.",
+      "Lenders needed a fast, visual way to evaluate loan applicants and identify high-risk customer segments instead of digging through static spreadsheets.",
     solution:
-      "Built an interactive Power BI dashboard driven by a cleaned SQL dataset and DAX measures that score and segment borrowers by risk band.",
+      "Built a credit risk analytics dashboard using Python, Pandas, and SQL for data cleaning, EDA, and risk segmentation across income, credit score, loan amount, repayment history, and debt-to-income ratio.",
     features: [
-      "Risk scoring and segmentation by demographic and financial factors",
-      "Portfolio-level default probability and exposure metrics",
-      "Drill-through pages for individual applicant analysis",
-      "Dynamic DAX measures with what-if risk parameters",
+      "Risk segmentation across income, credit score, and debt-to-income ratio",
+      "Approval trend and default risk indicator tracking",
+      "Interactive Power BI dashboards for applicant profiles and lending KPIs",
+      "Drill-through analysis of high-risk customer segments",
     ],
     impact:
       "Enabled quicker, data-backed lending decisions and clearer visibility into high-risk segments across the portfolio.",
-    github: "https://github.com/reetikayadav/credit-risk-dashboard",
+    github: "https://github.com/reetika0104",
     accent: "rose",
     icon: "ShieldCheck",
   },
   {
     id: "churn-analytics",
     title: "Banking Customer Churn Analytics",
-    timeline: "2023",
-    tech: ["Python", "Pandas", "Power BI", "SQL"],
+    timeline: "Jan 2025 - Jun 2025",
+    tech: ["Python", "SQL", "Power BI", "Pandas", "Statistics"],
     problem:
       "A bank was losing customers without understanding which segments were leaving or why, limiting proactive retention efforts.",
     solution:
-      "Analyzed customer data with Python and Pandas to identify churn drivers, then visualized retention insights and cohort behavior in Power BI.",
+      "Analyzed 10,000+ banking customer records with Python, Pandas, and SQL to identify churn patterns, high-risk segments, and key retention factors, then visualized insights in Power BI.",
     features: [
-      "Exploratory data analysis of churn drivers",
-      "Customer segmentation and cohort retention views",
-      "Churn rate KPIs by product, tenure, and geography",
-      "Actionable retention recommendations",
+      "EDA and customer segmentation on 10,000+ records",
+      "Churn rate tracking by demographics and account activity",
+      "Cohort and retention opportunity analysis",
+      "Power BI dashboards highlighting at-risk segments",
     ],
     impact:
-      "Highlighted the top churn drivers and at-risk segments, providing a foundation for targeted retention campaigns.",
-    github: "https://github.com/reetikayadav/banking-churn-analytics",
+      "Surfaced the top churn drivers and at-risk segments, providing a foundation for targeted retention campaigns.",
+    github: "https://github.com/reetika0104",
     accent: "violet",
     icon: "TrendingUp",
   },
@@ -171,26 +208,26 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    role: "AI Business Intelligence Analyst",
-    org: "PMKVY",
-    duration: "570 Hour Program",
-    responsibilities: [
-      "Completed an intensive program focused on AI-driven business intelligence",
-      "Built dashboards and reports translating data into business insights",
-      "Applied statistical methods to analyze and interpret datasets",
-    ],
-    skills: ["Power BI", "SQL", "Python", "Business Intelligence", "Statistics"],
-  },
-  {
     role: "Graphic Design & Event Management Intern",
     org: "Happy Events",
-    duration: "Internship",
+    duration: "Dec 2025 - Jan 2026",
     responsibilities: [
+      "Collaborated with clients to understand requirements and deliver structured visual concepts",
       "Designed event graphics and promotional assets",
-      "Coordinated event logistics and on-ground management",
-      "Collaborated with teams to deliver events on schedule",
+      "Improved communication and project coordination skills through hands-on delivery",
     ],
     skills: ["Graphic Design", "Event Management", "Communication", "Teamwork"],
+  },
+  {
+    role: "PMKVY Internship (Power BI / Business Intelligence)",
+    org: "Pradhan Mantri Kaushal Vikas Yojana",
+    duration: "Jan 2025 - Apr 2025",
+    responsibilities: [
+      "Worked on real-time data analysis projects using Microsoft Power BI under a government upskilling initiative",
+      "Cleaned, transformed, and visualized datasets to identify trends and generate actionable insights",
+      "Built interactive dashboards with charts, slicers, filters, and KPI cards to support reporting and decision-making",
+    ],
+    skills: ["Power BI", "SQL", "Data Analysis", "Business Intelligence", "Statistics"],
   },
 ];
 
@@ -204,32 +241,46 @@ export type Certification = {
 
 export const certifications: Certification[] = [
   {
-    title: "Programming in Java",
-    issuer: "NPTEL",
-    date: "2024",
-    credentialUrl: "#",
-    icon: "Coffee",
-  },
-  {
     title: "AI Business Intelligence Analyst",
-    issuer: "PMKVY",
-    date: "2024",
-    credentialUrl: "#",
+    issuer: "PMKVY - Skill India",
+    date: "2025",
+    credentialUrl: "/certificates/pmkvy-bi.pdf",
     icon: "Brain",
   },
   {
+    title: "Programming in Java",
+    issuer: "NPTEL",
+    date: "2024",
+    credentialUrl: "/certificates/java-nptel.jpeg",
+    icon: "Coffee",
+  },
+  {
     title: "Web Design & Development",
-    issuer: "NSDC",
+    issuer: "NSDC - Skill India",
     date: "2023",
-    credentialUrl: "#",
+    credentialUrl: "/certificates/web-design-nsdc.jpeg",
     icon: "Globe",
   },
   {
-    title: "Data Analytics Foundations",
-    issuer: "Self-paced",
-    date: "2023",
-    credentialUrl: "#",
-    icon: "BarChart3",
+    title: "SQL (Advanced)",
+    issuer: "HackerRank",
+    date: "2024",
+    credentialUrl: "/certificates/hackerrank-sql.jpeg",
+    icon: "Terminal",
+  },
+  {
+    title: "Business Communication",
+    issuer: "HP LIFE",
+    date: "2024",
+    credentialUrl: "/certificates/hp-life-comm.jpeg",
+    icon: "MessagesSquare",
+  },
+  {
+    title: "GenAI Hackathon",
+    issuer: "GenAI",
+    date: "2024",
+    credentialUrl: "/certificates/genai-hackathon.jpeg",
+    icon: "Sparkles",
   },
 ];
 
@@ -242,21 +293,21 @@ export type Leadership = {
 export const leadership: Leadership[] = [
   {
     role: "Training & Placement Coordinator",
-    org: "College",
+    org: "Thakur College of Engineering & Technology",
     description:
-      "Coordinated placement activities, liaised with recruiters, and supported peers through the hiring process.",
+      "Act as a bridge between students and the T&P Cell by sharing placement updates, coordinating drives, and supporting peers in resume building, aptitude preparation, and career opportunities. (2023 - 2027)",
   },
   {
     role: "Joint Outreach Secretary",
-    org: "Student Body",
+    org: "TSDW - TCET",
     description:
-      "Led outreach initiatives, managed communications, and organized collaborative events.",
+      "Managed outreach activities, coordinated with student committees, and promoted intercollegiate collaboration, enhancing leadership, communication, and organizational skills. (2025 - 2026)",
   },
   {
-    role: "Green Club Event Manager",
-    org: "Green Club",
+    role: "Event Manager",
+    org: "TCET's Green Club",
     description:
-      "Organized sustainability events, managed volunteers, and drove awareness campaigns.",
+      "Organized and led sustainability-driven events and campaigns including beach clean-up drives, documentary screenings, school visits, and plantation activities, promoting teamwork and environmental awareness. (2024 - 2025)",
   },
 ];
 
@@ -265,20 +316,23 @@ export type Achievement = {
   event: string;
   rank: string;
   icon: string;
+  credentialUrl?: string;
 };
 
 export const achievements: Achievement[] = [
   {
-    title: "Winner",
-    event: "KnowCode 3.0",
+    title: "Winner - KnowCode 3.0",
+    event: "KJ Somaiya Hackathon",
     rank: "1st Place",
     icon: "Trophy",
+    credentialUrl: "/certificates/knowcode.jpeg",
   },
   {
-    title: "Finalist",
-    event: "CodeRush 3.0",
+    title: "Finalist - CodeRush 3.0",
+    event: "YCCE",
     rank: "Finalist",
     icon: "Medal",
+    credentialUrl: "/certificates/coderush.jpeg",
   },
 ];
 

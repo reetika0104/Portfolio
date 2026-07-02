@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Github, Linkedin, Mail, MapPin, Send, CheckCircle2 } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Phone, Send, CheckCircle2 } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -38,8 +38,9 @@ export function Contact() {
 
   const contactItems = [
     { icon: Mail, label: "Email", value: profile.email, href: `mailto:${profile.email}` },
-    { icon: Linkedin, label: "LinkedIn", value: "in/reetikayadav", href: profile.socials.linkedin },
-    { icon: Github, label: "GitHub", value: "@reetikayadav", href: profile.socials.github },
+    { icon: Phone, label: "Phone", value: profile.phone, href: `tel:${profile.phone.replace(/\s/g, "")}` },
+    { icon: Linkedin, label: "LinkedIn", value: "reetika-yadav", href: profile.socials.linkedin },
+    { icon: Github, label: "GitHub", value: "@reetika0104", href: profile.socials.github },
     { icon: MapPin, label: "Location", value: profile.location, href: undefined },
   ];
 

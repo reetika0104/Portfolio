@@ -12,6 +12,10 @@ import {
   Globe,
   Trophy,
   Medal,
+  LineChart,
+  Terminal,
+  MessagesSquare,
+  Sparkles,
   type LucideIcon,
 } from "lucide-react";
 
@@ -32,6 +36,10 @@ export const iconMap: Record<string, LucideIcon> = {
   Globe,
   Trophy,
   Medal,
+  LineChart,
+  Terminal,
+  MessagesSquare,
+  Sparkles,
 };
 
 export function getIcon(name: string): LucideIcon {
