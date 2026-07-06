@@ -21,7 +21,7 @@ export const profile = {
   languages: ["English", "Hindi", "Marathi"],
   resumeUrl: "/resume.pdf",
   // Replace with a real photo at /public/profile.jpg and update this path.
-  photo: "/profile.svg",
+  photo: "/profile.jpg",
   socials: {
     github: "https://github.com/reetika0104",
     linkedin: "https://www.linkedin.com/in/reetika-yadav-a38979327",
